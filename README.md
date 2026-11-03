@@ -55,7 +55,7 @@
     - [Technology Advantages](#technology-advantages)
     - [TheraForge Benefits](#theraforge-benefits)
     - [TheraForge Features](#theraforge-features)
-9. [Security](#security)
+9. [TheraForge Security](#theraforge-security)
 10. [Installation](#installation)
 11. [Conclusion](#conclusion)
 12. [License](#license)
@@ -296,9 +296,9 @@ Using a **low-code meta-platform** such as TheraForge for rapid application deve
 **Much more still to come...**
 </details>
 
-# Security
+# TheraForge Security
 
-TheraForge prioritizes data security with quantum-safe end-to-end encryption. All user data is secured during transmission and storage, ensuring compliance with the highest data protection standards. The platform also supports secure authentication mechanisms, audit trails, and robust access controls to safeguard sensitive health information.
+TheraForge prioritizes data security with **quantum-safe end-to-end encryption**. All user data is secured during transmission and storage, ensuring compliance with the highest data protection standards. The platform also supports secure authentication mechanisms, audit trails, and robust access controls to safeguard sensitive health information.
 
 The code is analyzed and tested for **security vulnerabilities** and the use of **TLS 1.3 with forward secrecy** is verified:
 <br />
@@ -327,6 +327,14 @@ The code is analyzed and tested for **security vulnerabilities** and the use of 
 **ZAP Report**
 
 <p align="center"><img src="Docs/14-ZAP-Report.png" width=100% height=100%></p>
+
+<br />
+
+**Mozilla HTTP Observatory Report**
+
+<p align="center"><img src="Docs/15-Mozilla-HTTP-Observatory-Report.png" width=100% height=100%></p>
+
+<br />
 
 # Installation
 
