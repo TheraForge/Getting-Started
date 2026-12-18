@@ -1,6 +1,6 @@
 # Getting Started with TheraForge
 
-## Overview: Why TheraForge?
+## Overview: Why Build with TheraForge?
 
 * Want to **rapidly develop digital-health applications** without building the entire digital-health stack yourself, with an agentic AI productivity booster?
 * Looking for a **Firebase mBaaS replacement** that is optimized for wellness applications or that is simply cheaper with a deterministic pricing?
