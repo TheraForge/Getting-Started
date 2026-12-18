@@ -35,7 +35,7 @@
 
 # Table of Contents
 
-1. [Overview: Why TheraForge?](#overview-why-theraforge)
+1. [Overview: Why Build with TheraForge?](#overview-why-build-with-theraforge)
 2. [What is TheraForge?](#what-is-theraforge)
 3. [Who is TheraForge for?](#who-is-theraforge-for)
 4. [Architecture](#architecture)
