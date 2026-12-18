@@ -9,7 +9,7 @@
 * Looking for a **privacy-first app architecture** with native security and **full offline-first behavior**? Which can integrate **AI on-device** for maximum security or work **in the cloud**, for example, on aggregated anonymized data?
 * Or simply looking to create a patient-reported outcomes (PROs) application with **native end-to-end encryption** to satisfy privacy regulations?
 
-**Then TheraForge is the solution that can help you: [learn more below.](#what-is-theraforge)**
+**Then TheraForge is the solution that can help you: we call it a meta-platform. [Learn more about it below.](#what-is-theraforge)**
 
 <h3 align="center">Forged by humans. Handcrafted with care.</h3>
 
